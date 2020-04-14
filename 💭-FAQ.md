@@ -1,3 +1,17 @@
+### Recommended Setup
+
+To get the best experience from this extension (and other translation services as well), We recommend you use the following setup:
+
+- Use `JSON` or `YAML` as your locale files. (Although other formats are supported as well, JSON and YAML works best for statistical analysis)
+- The following configuration allows you to stay synced through all the locales.
+
+```jsonc
+{
+  "i18n-ally.sortKeys": true,
+  "i18n-ally.keepFulfilled": true,
+}
+```
+
 ### The extension doesn't work/show up (There is no icon in Activity bar)
 
 This extension support numerous frameworks. Be sure the framework you are using is on [the list](https://github.com/antfu/i18n-ally#-supported-frameworks).
