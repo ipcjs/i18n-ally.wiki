@@ -15,8 +15,8 @@
 [**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-System)
 
 [**⚙️ Configurations**](https://github.com/antfu/i18n-ally/wiki/Configurations)
+- [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Supported-Locale-Formats)
 - [Machine Translation](https://github.com/antfu/i18n-ally/wiki/Machine-Translation)
-- [Supported Locale Formats](https://github.com/antfu/i18n-ally/wiki/Supported-Locale-Formats)
 - [Path Matcher](https://github.com/antfu/i18n-ally/wiki/Path-Matcher)
 - [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces)
 - [Custom Framework](https://github.com/antfu/i18n-ally/wiki/Custom-Framework)
