@@ -20,4 +20,4 @@ You default, your name and email are read from your git setting. You can change 
 "i18n-ally.review.user.email": "hi@example.com",
 ```
 
-Avatars are requested from [Gravatar](https://en.gravatar.com/) with your email, which is commonly used by many websites. Set one now if you haven't!
+Avatars are requested from [Gravatar](https://en.gravatar.com/) with your email, which is widely used by many websites/softwares. Set one now if you haven't!
