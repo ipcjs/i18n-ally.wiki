@@ -20,17 +20,17 @@ When multiple engines are provided, it will try to use from left to right until 
 
 ## Advanced Translating Options
 
-```yml
-# Default values are listed with the config options 
+```jsonc
+// Default values are listed with the config options 
 
-# Amount of translation jobs run at the same time
+// Amount of translation jobs run at the same time
 "i18n-ally.translate.parallels": 5,
 
-# Prompt to select source locale on translating every time. 
-# If set false, the source language in the config will be used.
+// Prompt to select source locale on translating every time. 
+// If set false, the source language in the config will be used.
 "i18n-ally.translate.promptSource": false,
 
-# Override existing messages on translating.
-# If set false, no-empty keys will be ignored on batch translating.
+// Override existing messages on translating.
+// If set false, no-empty keys will be ignored on batch translating.
 "i18n-ally.translate.overrideExisting": false,
 ```
