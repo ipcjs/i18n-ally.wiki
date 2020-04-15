@@ -25,3 +25,5 @@
 - [Migration from v0.x](https://github.com/antfu/i18n-ally/wiki/Migration-v0.x)
 
 [**🧱 Contribute**](https://github.com/antfu/i18n-ally/wiki/Contribute)
+
+<br>
