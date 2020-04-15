@@ -12,7 +12,7 @@
 
 [**📝 Editor UI**](https://github.com/antfu/i18n-ally/wiki/Editor-UI)
 
-[**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-System)
+[**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System)
 
 [**⚙️ Configurations**](https://github.com/antfu/i18n-ally/wiki/Configurations)
 - [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Supported-Locale-Formats)
