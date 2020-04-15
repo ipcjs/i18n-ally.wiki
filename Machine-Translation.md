@@ -2,12 +2,14 @@
 
 We are currently offering the following translating API services to those.
 
-| Name | Website | Quote | Note | 
-| ---- | ---- | --- | --- |
-| `google` | https://translate.google.com/ | Unlimited* | |
-| `google-cn` | https://translate.google.cn/ | Unlimited* | Same as `google` for users from China |
+| Name | Website | Quote | 
+| ---- | ---- | --- |
+| `google` | https://translate.google.com/ | Unlimited* |
+| `google-cn`** | https://translate.google.cn/ | Unlimited* |
 
 > \* *Using the same API as the web version of translate.google.com, it seems like no quote limitations. If you are working on a huge amount of messages, please consider using an external translating tool in case of abusing.*
+
+> \*\* *Same as `google` but for users from China*
 
 You can specify the services you want to use by (default to `["google"]`)
 ```jsonc
