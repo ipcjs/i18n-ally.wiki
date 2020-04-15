@@ -14,12 +14,10 @@
 
 [**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-System)
 
-[**🌎 Machine Translation**](https://github.com/antfu/i18n-ally/wiki/Machine-Translation)
-
 [**⚙️ Configurations**](https://github.com/antfu/i18n-ally/wiki/Configurations)
 - [Path Matcher](https://github.com/antfu/i18n-ally/wiki/Path-Matcher)
 - [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces)
-- [Translation](https://github.com/antfu/i18n-ally/wiki/Translation)
+- [Machine Translation](https://github.com/antfu/i18n-ally/wiki/Machine-Translation)
 - [Custom Framework](https://github.com/antfu/i18n-ally/wiki/Custom-Framework)
 
 **🗃 Migration**
