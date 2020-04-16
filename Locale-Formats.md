@@ -1,3 +1,5 @@
+## Supported Locale Formats
+
 | Format | Read | Write | Annotations | Note |
 | ---    | ---  | ---   | ---         | ---  |
 | **JSON**   | ✅ | ✅ | ✅ |  |
@@ -20,3 +22,21 @@ To manually choose enabled formats:
 ```
 
 > 💡 From v2.0, formats other than `JSON`, `YAML` and `JSON5` would be disabled by default.
+
+## Related Configures
+
+```jsonc
+// Sort keys alphabetically when saving
+// Only works for json and yaml
+"i18n-ally.sortKeys": false,
+
+// Locale files indentation size
+"i18n-ally.indent": 2,
+
+// Locale files tab style
+"i18n-ally.tabStyle": "space"
+
+// File encoding for reading and writing locale files. 
+// Set to "auto" to let it decide for you.
+"i18n-ally.tabStyle": "utf-8"
+```
