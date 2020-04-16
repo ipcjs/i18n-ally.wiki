@@ -27,6 +27,5 @@ Check out other sections for their related configs.
 | Field | Default | Description |
 | --- | --- | --- |
 | `keyMatchRegex` | `[\w\d\. \-\[\]]*?` | Regex for keypath matching. Set it to `.*?` to allow Unicode |
-| `promptTranslatingSource` | `false` | Prompt to select the source locale on translating every time. If set to false, the source language in the config will be used |
 | `disablePathParsing` | `false` | Enable this if you use natural languages as the key of your locale messages |
 | `readonly` | `false` | Work on read-only mode. Translating and editing will be disabled |
