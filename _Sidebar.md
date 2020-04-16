@@ -16,7 +16,7 @@
 
 **⚙️ Configurations**
 - [Common](https://github.com/antfu/i18n-ally/wiki/Configurations)
-- [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Supported-Locale-Formats)
+- [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Locale-Formats)
 - [Machine Translation](https://github.com/antfu/i18n-ally/wiki/Machine-Translation)
 - [Path Matcher](https://github.com/antfu/i18n-ally/wiki/Path-Matcher)
 - [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces)
