@@ -10,7 +10,7 @@
 
 [**💭 FAQ**](https://github.com/antfu/i18n-ally/wiki/FAQ)
 
-[**🕸 Frameworks**](https://github.com/antfu/i18n-ally/wiki/Supported-Frameworks)
+[**🧱 Frameworks**](https://github.com/antfu/i18n-ally/wiki/Supported-Frameworks)
 
 [**📝 Editor UI**](https://github.com/antfu/i18n-ally/wiki/Editor-UI)
 
@@ -28,7 +28,7 @@
 - [Migration from v1.x](https://github.com/antfu/i18n-ally/wiki/Migration-v1.x)
 - [Migration from v0.x](https://github.com/antfu/i18n-ally/wiki/Migration-v0.x)
 
-[**🧱 Contribute**](https://github.com/antfu/i18n-ally/wiki/Contribute)
+[**🔩 Contribute**](https://github.com/antfu/i18n-ally/wiki/Contribute)
 
 [**📰 Changelog**](https://github.com/antfu/i18n-ally/blob/master/CHANGELOG.md)
 
