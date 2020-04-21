@@ -103,14 +103,7 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 <img src="https://raw.github.com/antfu/i18n-ally/master/screenshots/frameworks/chrome.svg" height="20" alt="">
 <a href="https://developer.chrome.com/extensions/i18n">Chrome Extension</a>
 </td><td>
-manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;chrome-ext&quot;</code>
-</td></tr>
-
-<tr><td>
-<img src="https://raw.github.com/antfu/i18n-ally/master/screenshots/frameworks/angular.svg" height="20" alt="">
-<a href="https://angular.io/">Angular</a>(native)
-</td><td>
-<a href="https://github.com/antfu/i18n-ally/issues/114">Vote Here</a>
+<sub>manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;chrome-ext&quot;</code></sub>
 </td></tr>
 
 <tr><td>
@@ -121,3 +114,9 @@ manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;chrome-e
 
 </tbody>
 </table>
+
+
+If you would like to make it work for frameworks not listed above, you can:
+  - Open a [Framework Support Request](https://github.com/antfu/i18n-ally/issues/new?assignees=&labels=framework+request&template=framework-support-request.md&title=%5BFramework+Request%5D)
+  - Fork and raise a Pull Request
+  - [Config your custom framework](https://github.com/antfu/i18n-ally/wiki/Custom-Framework)
