@@ -10,7 +10,7 @@
 
 [**💭 FAQ**](https://github.com/antfu/i18n-ally/wiki/FAQ)
 
-[**🕸 Supported Frameworks**](https://github.com/antfu/i18n-ally/wiki/Supported-Frameworks)
+[**🕸 Frameworks**](https://github.com/antfu/i18n-ally/wiki/Supported-Frameworks)
 
 [**📝 Editor UI**](https://github.com/antfu/i18n-ally/wiki/Editor-UI)
 
