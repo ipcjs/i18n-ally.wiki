@@ -24,4 +24,11 @@ Avatars are requested from [Gravatar](https://en.gravatar.com/) with your email,
 
 ## Translation Candidates
 
-// TODO:
+By default, machine translating will directly write the translation to the locale files. But if you would like to have one more layer of controlling machine-translated content, you can enable the Translation Candidates System by
+
+```jsonc
+"i18n-ally.translate.saveAsCandidates": true,
+```
+
+// WIP
+
