@@ -28,4 +28,4 @@ This feature is disabled by default, but can be enabled by the framework you use
 "i18n-ally.namespace": true
 ```
 
-For more complex use cases, please refer to [Path Matcher](./path_matcher.md).
+For more complex use cases, please refer to [Path Matcher](https://github.com/antfu/i18n-ally/wiki/Path-Matcher).
