@@ -12,7 +12,7 @@ Some i18n frameworks require you to use some kind of name conversions. For examp
 
 > Note: if you are using i18n-ally for VSCode i18n, you don't need to do this. It's already setup out of the box.
 
-### Custom [Namespaces](./namespace.md) Match
+### Custom [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces) Match
 
 You can use path matcher to customize how namespaces are captured. You need to enable the namespace config first, for it to work.
 
