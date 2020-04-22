@@ -22,7 +22,7 @@ i18n.t('common.hello') // Hello
 i18n.t('common.foo.bar') // Foobar
 ```
 
-This feature is disabled by default, but can be enabled by the framework you use (Laravel for example). If you want to use it, you can set it explicitly.
+This feature is disabled by default, but can be enabled by the framework you use (Laravel for example). You can also set it explicitly.
 
 ```jsonc
 "i18n-ally.namespace": true
