@@ -4,11 +4,15 @@ Reviewing is a common feature you could found on many online translation managem
 
 ## Review
 
-// TODO:
+Reviewing is accessible in the [Editor UI](https://github.com/antfu/i18n-ally/wiki/Editor-UI), Gutters and the side panel. You could use the reviewing system to leave comments and give suggestions.
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/review-editor.png?raw=true)
+![](https://github.com/antfu/i18n-ally/blob/screenshots/review-gutter.png?raw=true)
+![](https://github.com/antfu/i18n-ally/blob/screenshots/review-sidebar.png?raw=true)
 
 ## Collaboration
 
-The review comments will be stored in `.vscode/i18n-ally-reviews.yml`. We suggest you commit this file into git and then you can see the comments from others. In this way, the reviews state is always matched to the translations you have!
+The review comments will be stored in `.vscode/i18n-ally-reviews.yml`. We suggest you commit this file into git in order to collaborate with others. In this way, the reviews state is always matched to the translations you have!
 
 You default, your name and email are read from your git setting. You can change them by
 
@@ -30,5 +34,7 @@ By default, machine translating will directly write the translation to the local
 "i18n-ally.translate.saveAsCandidates": true,
 ```
 
-// WIP
+With the translation candidates, you can review and edit the translation before being wroten to your locale files. 
 
+![](https://github.com/antfu/i18n-ally/blob/screenshots/translation-candidate-editor.png?raw=true)
+![](https://github.com/antfu/i18n-ally/blob/screenshots/translation-candidate-sidebar.png?raw=true)
