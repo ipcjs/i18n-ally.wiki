@@ -14,13 +14,22 @@ I have opened the permission for editing to everyone. If you find any typo or im
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/review-sidebar.png?raw=true)
 
+<h3 align='center'><a href='https://github.com/antfu/i18n-ally/wiki/Editor-UI'>Editor UI</a> & <a href='https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System'>Review System</a></h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/review-editor.png?raw=true)
+
 <h3 align='center'>Extract Translations from Code</h3>
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/extract.png?raw=true)
 
-<h3 align='center'>Extract Translations from Code</h3>
+<h3 align='center'>Report Missing Translations</h3>
 
-![](https://github.com/antfu/i18n-ally/blob/screenshots/extract.png?raw=true)
+![](https://github.com/antfu/i18n-ally/blob/screenshots/problems.png?raw=true)
+
+<h3 align='center'>Machine Translation</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/quick-actions.png?raw=true)
+
 <h3 align='center'>Annotations for JSON and YAML</h3>
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/annotation-locale.png?raw=true)
