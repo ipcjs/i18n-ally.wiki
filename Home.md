@@ -3,3 +3,22 @@ Welcome to the i18n-ally wiki!
 This is still working in progress and it will be for [v2.0](https://github.com/antfu/i18n-ally/pull/251).
 
 I have opened the permission for editing to everyone. If you find any typo or improvements, feel free to edit them, with my thanks :).
+
+## Main Features
+
+<h3 align='center'>Hover and Direct Actions</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/hover.png?raw=true)
+
+<h3 align='center'>Manage All Translations in One Place</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/review-sidebar.png?raw=true)
+
+<h3 align='center'>Extract Translations from Code</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/extract.png?raw=true)
+
+<h3 align='center'>Annotations for JSON and YAML</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/annotation-locale.png?raw=true)
+
