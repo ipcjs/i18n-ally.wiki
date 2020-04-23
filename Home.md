@@ -4,7 +4,7 @@ This is still working in progress and it will be for [v2.0](https://github.com/a
 
 I have opened the permission for editing to everyone. If you find any typo or improvements, feel free to edit them, with my thanks :).
 
-## Main Features
+<h2 align='center'>Features</h2>
 
 <h3 align='center'>Hover and Direct Actions</h3>
 
@@ -18,6 +18,9 @@ I have opened the permission for editing to everyone. If you find any typo or im
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/extract.png?raw=true)
 
+<h3 align='center'>Extract Translations from Code</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/extract.png?raw=true)
 <h3 align='center'>Annotations for JSON and YAML</h3>
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/annotation-locale.png?raw=true)
