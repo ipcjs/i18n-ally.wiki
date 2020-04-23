@@ -6,6 +6,10 @@ I have opened the permission for editing to everyone. If you find any typo or im
 
 <h2 align='center'>Features</h2>
 
+<h3 align='center'>Inline Annotations</h3>
+
+![](https://github.com/antfu/i18n-ally/blob/screenshots/annotation-animated.gif?raw=true)
+
 <h3 align='center'>Hover and Direct Actions</h3>
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/hover.png?raw=true)
