@@ -3,10 +3,12 @@
 ## Breaking Changes
 
 - Javascript, Typescript, INI, POT locale parsers are now disabled by default. You can enabled them by `"i18n-ally.enabledParsers": ["js", "ts", "ini"]`
-
+- Config `i18n-ally.promptTranslatingSource` renamed to `i18n-ally.translate.promptSource`
+- Config `i18n-ally.keyMatchRegex` renamed to `i18n-ally.regex.key`
+- Config `i18n-ally.derivedKeyRules` renamed to `i18n-ally.usage.derivedKeyRules`
+- `keyMatchReg` field in custom framework renamed to `usageMatchRegex`
 
 ## New Features
-
 
 <details>
 <summary><a href='https://github.com/antfu/i18n-ally/wiki/Editor UI'>Editor UI</a></summary>
@@ -21,6 +23,12 @@
 </details>
 
 <details>
+<summary><a href='https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System#translation-candidates'>Translation Candidates</a></summary>
+
+![](https://github.com/antfu/i18n-ally/raw/screenshots/translation-candidate-editor.png?raw=true)
+</details>
+
+<details>
 <summary>In place annotations</summary>
 
 ![](https://github.com/antfu/i18n-ally/raw/screenshots/annotation-animated.gif?raw=true)
@@ -31,3 +39,10 @@ If you would like to use the side annotations in v1.x, config with
 "i18n-ally.annotationInPlace": false,
 ```
 </details>
+
+
+## Changes
+
+- Performance improves
+- Translation services improve
+- New config `i18n-ally.languageTagSystem` (default to `bcp47`)
