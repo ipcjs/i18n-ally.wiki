@@ -1,1 +1,1 @@
-This wiki is **for v2.0 and later** and [v2.0 is not released yet](https://github.com/antfu/i18n-ally/pull/251). If you are looking for docs for v1.x stable, please check the [README](https://github.com/antfu/i18n-ally#readme).
+This wiki is **for v2.0 and later**. If you are looking for docs for v1.x stable, please check the [v1.x branch](https://github.com/antfu/i18n-ally/tree/v1.x#readme).
