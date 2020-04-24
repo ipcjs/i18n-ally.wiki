@@ -1,4 +1,6 @@
-# 🚧 WIP. v2.0 is not released yet.
+🎉 **i18n Ally v2.0** is released with the new Editor UI and Review System! Hope you enjoy this update ;) 
+
+Thanks for all the support!
 
 ## Breaking Changes
 
@@ -43,9 +45,10 @@ If you would like to use the side annotations in v1.x, config with
 
 ## Notable Changes
 
+- Docs moved to [Wiki](https://github.com/antfu/i18n-ally/wiki)
 - Performance improves
 - Translation services improve
 - New config `i18n-ally.translate.services`
 - New config `i18n-ally.languageTagSystem` (default to `bcp47`)
 - Update icons to match VS Code's new icon system
-- Transloco: support [`read` usage](https://netbasal.gitbook.io/transloco/translation-in-the-template/structural-directive#utilizing-the-read-input)
+- Transloco: support [`read`](https://netbasal.gitbook.io/transloco/translation-in-the-template/structural-directive#utilizing-the-read-input) usage
