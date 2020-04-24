@@ -1,6 +1,8 @@
-🎉 **i18n Ally v2.0** is released with the new Editor UI and Review System! Hope you enjoy this update ;) 
+🎉 **i18n Ally v2.0** is released with the new Editor UI and Review System! 
 
-Thanks for all the support!
+Thanks for all the support and hope you enjoy this update ;) 
+
+[Detailed Changelog](https://github.com/antfu/i18n-ally/blob/master/CHANGELOG.md#200-2020-04-24)
 
 ## Breaking Changes
 
