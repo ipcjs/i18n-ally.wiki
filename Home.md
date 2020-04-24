@@ -38,3 +38,10 @@ I have opened the permission for editing to everyone. If you find any typo or im
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/annotation-locale.png?raw=true)
 
+<h3 align="center"> General </h3>
+
+- Supports multi-root workspaces
+- Supports remote development
+- Supports numerous popular frameworks
+- Supports [linked locale messages](https://kazupon.github.io/vue-i18n/guide/messages.html#linked-locale-messages)
+- Uses i18n for the extension itself, of course. [Translation List](https://github.com/antfu/i18n-ally#-multilingual-support)
