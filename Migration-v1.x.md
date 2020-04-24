@@ -41,8 +41,11 @@ If you would like to use the side annotations in v1.x, config with
 </details>
 
 
-## Changes
+## Notable Changes
 
 - Performance improves
 - Translation services improve
+- New config `i18n-ally.translate.services`
 - New config `i18n-ally.languageTagSystem` (default to `bcp47`)
+- Update icons to match VS Code's new icon system
+- Transloco: support [`read` usage](https://netbasal.gitbook.io/transloco/translation-in-the-template/structural-directive#utilizing-the-read-input)
