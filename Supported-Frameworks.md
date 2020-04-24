@@ -1,3 +1,5 @@
+Supported frameworks are auto-detected when a matching dependency is found in the project.
+
 <table>
 <thead><tr><th>Framework</th><th>Trigger Packages</th></tr></thead>
 <tbody>
