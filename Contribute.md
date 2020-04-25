@@ -1,6 +1,6 @@
 Glad to know you want to contribute! Thanks in advance.
 
-### Help Translating
+## Help Translating
 
 If you would like to help translate this extension, you can do it by following steps.
 
@@ -14,15 +14,17 @@ If you would like to help translate this extension, you can do it by following s
 
 Much appreciated! 谢谢你!
 
-### Extension Developemnt
+## Extension Developemnt
 
 You would need to VS Code to run the development builds.
+
+Please make sure you have installed extensions listed in [the project recommendation](https://github.com/antfu/i18n-ally/blob/master/.vscode/extensions.json).
 
 Before you go, install the dependencies by
 ```bash
 npm i
 ```
 
-Then press F5 to start the debug editor.
+Then press `F5` to start the debug editor.
 
 You will need to click the green refresh button on the debug panel to update your changes.
