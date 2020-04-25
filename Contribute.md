@@ -27,4 +27,4 @@ npm i
 
 Then press `F5` to start the debug editor.
 
-You will need to click the green refresh button on the debug panel to update your changes.
+After doing some changes, you will need to click the green refresh button on the debug panel to update.
