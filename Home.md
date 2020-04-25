@@ -1,5 +1,5 @@
 <h1 align='center'>Welcome to the i18n Ally wiki!</h1>
-<p align='center'>Check out guides in the right panel 👉</p>
+<p align='center'>Check out guides on the right panel 👉</p>
 
 <p align="center">
 <img src="https://github.com/antfu/i18n-ally/blob/screenshots/full-logo.png?raw=true" alt="logo" width="500"/>
