@@ -89,6 +89,13 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 </td></tr>
 
 <tr><td>
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/airbnb.svg" height="20" alt="">
+<a href="https://airbnb.io/polyglot.js/">Polyglot.js</a>
+</td><td>
+<a href="https://airbnb.io/polyglot.js/"><code>node-polyglot</code></a>
+</td></tr>
+
+<tr><td>
 <img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/i18n-tag.svg" height="20" alt="">
 <a href="http://i18n-tag.kolmer.net/">i18nTag</a>
 </td><td>
