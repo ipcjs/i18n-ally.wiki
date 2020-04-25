@@ -1,3 +1,5 @@
+To start doing configurations, you can go with VS Code built-in setting editor. Or check the detailed explanations below.
+
 ## Common Configurations
 
 All fields must be prefixed with "`i18n-ally.`" in settings.
