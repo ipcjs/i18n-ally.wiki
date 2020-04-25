@@ -58,6 +58,15 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 <a href="https://laravel.com/"><code>laravel/framework</code></a>
 </td></tr>
 
+
+<tr><td>
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/svelte.svg" height="20" alt="">
+<a href="https://svelte.dev">Svelte</a>
+</td><td>
+<a href="https://github.com/kaisermann/svelte-i18n"><code>svelte-i18n</code></a>
+</td></tr>
+
+
 <tr><td>
 <img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/rails.svg" height="20" alt="">
 <a href="https://guides.rubyonrails.org/i18n.html#configure-the-i18n-module">Rails</a>
