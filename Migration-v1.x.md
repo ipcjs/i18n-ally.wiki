@@ -6,7 +6,7 @@ Thanks for all the support and hope you enjoy this update ;)
 
 ## Breaking Changes
 
-- Javascript, Typescript, INI, POT locale parsers are now disabled by default. You can enabled them by `"i18n-ally.enabledParsers": ["js", "ts", "ini"]`
+- Javascript, Typescript, INI, POT locale parsers are now **disabled** by default. You can enable them by `"i18n-ally.enabledParsers": ["js", "ts", "ini"]`
 - Config `i18n-ally.promptTranslatingSource` renamed to `i18n-ally.translate.promptSource`
 - Config `i18n-ally.keyMatchRegex` renamed to `i18n-ally.regex.key`
 - Config `i18n-ally.derivedKeyRules` renamed to `i18n-ally.usage.derivedKeyRules`
