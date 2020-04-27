@@ -39,15 +39,17 @@ Some common examples:
 {locale}.json                # matches "fr-FR.json"
 ```
 
-The following table lists some keywords you may want to use. `{locale}` is required, while the others are optional.
+The following table lists some matchers you may want to use. `{locale}` is required, while the others are optional.
 
-| Keyword      | Description |
+| Matcher      | Description |
 | -----------  | ----------- |
-| {locale}     | Match the locale code, `en-US` `zh-CN` `fr` etc. |
-| {locale?}    | Optional version of `{locale}`, if not locale captured, the current source language will be applied |
-| {namespace}  | Match anything exclude folder separator `/`. It only matches one level of directories |
-| {namespaces} | Match anything. It can match multiple levels of directories. The folder separator will be converted to `.` in keypath |
-| {ext}        | File extensions, based on current enabled parsers |
+| `{locale}`     | Match the locale code, `en-US` `zh-CN` `fr` etc. |
+| `{namespace}`  | Match anything excludes folder separator `/`. It only matches one level of directories |
+| `{namespaces}` | Match anything. It can match multiple levels of directories. The folder separator will be converted to `.` in keypath |
+| `{ext}`        | File extensions, based on current enabled parsers |
+| `{locale?}`    | Optional version of `{locale}`, if not locale captured, the current source language will be applied |
+| `{namespace?}`    | Optional version of `{namespace}` |
+| `{namespaces?}`    | Optional version of `{namespaces}` |
 
 ### Example 1
 
