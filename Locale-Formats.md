@@ -6,6 +6,7 @@
 | **YAML**   | ✅ | ✅ | ✅ | *Comments will NOT be preserved\** |
 | **JSON5**  | ✅ | ✅ | ❌ | *Comments will NOT be preserved\** |
 | INI        | ✅ | ✅ | ❌ | *Comments will NOT be preserved\** |
+| SAP UI5    | ✅ | ✅ | ❌ | *Comments will NOT be preserved\** |
 | POT        | ✅ | ✅ | ❌ |  |
 | JavaScript | ✅ | ❌ | ❌ | *Read-only* |
 | TypeScript | ✅ | ❌ | ❌ | *Read-only* |
