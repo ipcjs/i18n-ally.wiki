@@ -96,6 +96,13 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 </td></tr>
 
 <tr><td>
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/ui5.svg" height="20" alt="">
+<a href="https://openui5.org/">SAP UI5</a>
+</td><td>
+<a href="https://www.npmjs.com/package/@ui5/cli"><code>@ui5/cli</code></a>
+</td></tr>
+
+<tr><td>
 <img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/i18n-tag.svg" height="20" alt="">
 <a href="http://i18n-tag.kolmer.net/">i18nTag</a>
 </td><td>
@@ -122,13 +129,6 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 <a href="https://developer.chrome.com/extensions/i18n">Chrome Extension</a>
 </td><td>
 <sub>manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;chrome-ext&quot;</code></sub>
-</td></tr>
-
-<tr><td>
-<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/ui5.svg" height="20" alt="">
-<a href="https://openui5.org/">SAP UI5</a>
-</td><td>
-<a href="https://www.npmjs.com/package/@ui5/cli"><code>@ui5/cli</code></a>
 </td></tr>
 
 <tr><td>
