@@ -125,11 +125,10 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 </td></tr>
 
 <tr><td>
-<img src="https://raw.githubusercontent.com/SAP/ui5-tooling/master/docs/images/UI5_logo_wide.png" height="20" alt="">
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/ui5.svg" height="20" alt="">
 <a href="https://openui5.org/">SAP UI5</a>
 </td><td>
 <a href="https://www.npmjs.com/package/@ui5/cli"><code>@ui5/cli</code></a>
-<sub>(or) manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;ui5&quot;</code></sub>
 </td></tr>
 
 <tr><td>
