@@ -24,6 +24,17 @@ Check out other sections for their related configs.
 - [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces)
 - [Custom Framework](https://github.com/antfu/i18n-ally/wiki/Custom-Framework)
 
+## Theme
+
+You can customize the annotation color by:
+
+```jsonc
+  "i18n-ally.theme.annotation": "rgba(153, 153, 153, .8)",
+  "i18n-ally.theme.annotationBorder": "rgba(153, 153, 153, .8)",
+  "i18n-ally.theme.annotationMissing": "#d37070",
+  "i18n-ally.theme.annotationMissingBorder": "#d37070",
+```
+
 ## Advanced Configurations
 
 | Field | Default | Description |
