@@ -14,7 +14,7 @@ Reviewing is accessible in the [Editor UI](https://github.com/antfu/i18n-ally/wi
 
 The review comments will be stored in `.vscode/i18n-ally-reviews.yml`. We suggest you commit this file into git in order to collaborate with others. In this way, the reviews state is always matched to the translations you have!
 
-You default, your name and email are read from your git setting. You can change them by
+By default, your name and email are read from your local git setting. You can change them by
 
 ```jsonc
 // default: git config user.name
