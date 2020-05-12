@@ -103,6 +103,13 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 </td></tr>
 
 <tr><td>
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/next-translate.svg" height="20" alt="">
+<a href="https://github.com/vinissimus/next-translate">next-translate</a>
+</td><td>
+<a href="https://www.npmjs.com/package/next-translate"><code>next-translate</code></a>
+</td></tr>
+
+<tr><td>
 <img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/i18n-tag.svg" height="20" alt="">
 <a href="http://i18n-tag.kolmer.net/">i18nTag</a>
 </td><td>
