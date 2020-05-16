@@ -28,13 +28,14 @@ If you want to start the server on VS Code startup, you can set the config:
 in `main.js`
 
 ```js
-const i18n = new VueI18n({...})
+// const i18n = new VueI18n({...})
 
 // add following lines, after you create vue-i18n instance and before you init the main Vue instance
-if (process.env.NODE_ENV === 'development')
+if (process.env.NODE_ENV === 'development') {
   window.$i18nAllyConfig = { name: 'vue-i18n', instance: i18n }
+}
 
-new Vue({...})
+// new Vue({...})
 ```
 
 ### Nuxt.js
@@ -50,4 +51,7 @@ TODO:
 
 </details>
 
+## Help Integrate with other frameworks
+
+// TODO:
 
