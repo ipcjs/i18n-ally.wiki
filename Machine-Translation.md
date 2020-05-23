@@ -21,7 +21,7 @@ When multiple engines are provided, it will try to use from left to right until 
 > 🧱 We are planning to add more services in the future, feel free to open PRs if you are interested in. [Entry](https://github.com/antfu/i18n-ally/blob/dev/src/translators/index.ts#L6-L9)
 
 
-## Translation Candidates
+## Translation Candidates/Review
 
 If you would like to have more control of the translated content, check out [this page](https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System#translation-candidates) for more details.
 
