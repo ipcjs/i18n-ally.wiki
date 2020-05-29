@@ -67,6 +67,19 @@ Also, `package.json` is relied on to detect which framework you are using. It sh
 
 Usually, `i18n ally` looks for your `package.json` file at the root of your project. If you don't have it at the root, you can always specify the framework(s) you are using by `i18n-ally.enabledFrameworks` config.
 
+## Some Flag Icons are not Displayed
+
+Due to the discussion in [#313](https://github.com/antfu/i18n-ally/issues/313), flags should not be used to represent languages. From v2.2.4, we changed the algorithm of match flags, language codes (the first two-letter locales in BCP-47) will no longer be used as a factor to match flags. 
+
+We would suggest you use a more specific `en-US` form instead of the `en` for example. But if you would like to set flags for two-letter locales anyway, you can use the config:
+
+```jsonc
+"i18n-ally.localeCountryMap": {
+  "en": "br", // show UK's flag instead of US's
+  "zh": "cn", // show Chinese flag for 'zh'
+  "ko": "ko", // show Korean flag for 'ko'
+}
+```
 
 ## Advanced folder directory configurations
 
