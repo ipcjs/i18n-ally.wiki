@@ -113,4 +113,4 @@ The following config would make it work,
 }
 ```
 
-> Learn more about [`pathMatcher`](./docs/path-matcher.md)
+> Learn more about [`pathMatcher`](https://github.com/antfu/i18n-ally/wiki/Path-Matcher)
