@@ -13,7 +13,7 @@ To start doing configurations, you can go with VS Code built-in setting editor. 
 | `annotations` | `true` | Enable inline annotations |
 | `keepFulfilled` | `false` | Always keep all keys fulfilled with empty strings |
 | `enabledFrameworks` | auto | Specify the supported framework(s) to enable. If no value is set, the extension will detect frameworks automatically |
-|`extract.keygenStrategy`|slug|Stragety of generating key. Can be `slug` or `random`|
+|`extract.keygenStrategy`| `slug` | Strategy of generating the keypath. Can be `slug`, `random` or `empty` |
 |`extract.keyPrefix`|''|String prepend to the extracting key.|
 |`extract.targetPickingStrategy`|none|Strategy dealing with situation that more than one locale files found. <br>`none`: User manually select which file to write extracted text to. <br>`most-similar`:  Automatically extract text to the file which path most matches to current file's path.<br>`file-previous`: Extract text to current file's previous selected locale file.<br>`global-previous`: Extract text to (current or other) file 's previous selected locale file.|
 
