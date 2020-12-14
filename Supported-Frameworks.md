@@ -139,6 +139,13 @@ Flutter(<a href="https://github.com/ilteoood/flutter_i18n">flutter_i18n</a>)
 </td></tr>
 
 <tr><td>
+<img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/php.svg" height="20" alt="">
+<a href="https://www.php.net/manual/en/function.gettext.php">PHP + Gettext</a>
+</td><td>
+<sub>manual config with <code>&quot;i18n-ally.enabledFrameworks&quot;: &quot;php-gettext&quot;</code></sub>
+</td></tr>
+
+<tr><td>
 🎎 <strong>Custom</strong>
 </td><td>
 <strong>For almost any framework! <a href="https://github.com/antfu/i18n-ally/wiki/Custom-Framework">How to...</a></strong></td>
