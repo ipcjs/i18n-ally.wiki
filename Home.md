@@ -2,7 +2,7 @@
 <p align='center'>Check out guides on the right panel 👉</p>
 
 <p align="center">
-<img src="https://github.com/antfu/i18n-ally/blob/screenshots/full-logo.png?raw=true" alt="logo" width="500"/>
+<img src="https://github.com/lokalise/i18n-ally/blob/master/screenshots/full-logo-new.png?raw=true" alt="logo" width="450"/>
 </p>
 
 <h2 align='center'>Features</h2>
