@@ -1,4 +1,3 @@
-<h1 align='center'>Welcome to the i18n Ally wiki!</h1>
 <p align='center'>Check out guides on the right panel 👉</p>
 
 <p align="center">
