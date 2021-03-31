@@ -16,6 +16,8 @@
 
 [**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System)
 
+[**🪨 Hard-coded Strings Extraction**](https://github.com/antfu/i18n-ally/wiki/Hard-coded-Strings-Extraction)
+
 **⚙️ Configurations**
 - [Common](https://github.com/antfu/i18n-ally/wiki/Configurations)
 - [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Locale-Formats)
