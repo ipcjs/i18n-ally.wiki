@@ -21,8 +21,9 @@ You would need to VS Code to run the development builds.
 Please make sure you have installed extensions listed in [the project recommendation](https://github.com/antfu/i18n-ally/blob/master/.vscode/extensions.json).
 
 Before you go, install the dependencies by
+
 ```bash
-npm i
+yarn install
 ```
 
 Then press `F5` to start the debug editor.
