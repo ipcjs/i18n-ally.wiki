@@ -14,18 +14,20 @@ If you would like to help translate this extension, you can do it by following s
 
 Much appreciated! 谢谢你!
 
-## Extension Developemnt
+## Extension Development
 
-You would need to VS Code to run the development builds.
+You would need to 
 
-Please make sure you have installed extensions listed in [the project recommendation](https://github.com/antfu/i18n-ally/blob/master/.vscode/extensions.json).
+[![Video demo of contributing to i18n Ally VSCode extension](https://user-images.githubusercontent.com/1920639/113513485-b034e900-9572-11eb-99df-332a5f5db158.png)](https://youtu.be/VWKALYfUgxU)
 
-Before you go, install the dependencies by
+Prerequisites:
+* VS Code to contribute to the extension development,
+* Extensions listed in [the project recommendation](https://github.com/antfu/i18n-ally/blob/master/.vscode/extensions.json).
 
-```bash
-yarn install
-```
+Development:
+1. Install the dependencies with `yarn install`
+1. Run "Debug" (it would be automatically preconfigured) -- press `F5` or go to "Run and debug" and click on ▶️ "Start debugging".
+1. A new VS Code instance with an extension loaded would start.
 
-Then press `F5` to start the debug editor.
-
-After doing some changes, you will need to click the green refresh button on the debug panel to update.
+After making changes in the extension source code, you will need to click the "Restart" button on the debug panel to update:
+![image](https://user-images.githubusercontent.com/1920639/113513743-d0b17300-9573-11eb-8b15-6b5b0053af8e.png)
