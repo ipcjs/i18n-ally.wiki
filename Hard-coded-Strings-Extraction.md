@@ -1,1 +1,29 @@
-WIP
+## Supported 
+
+* Vue templates,
+* JSX templates.
+
+File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
+
+## Extraction UI
+
+<img src="https://user-images.githubusercontent.com/1920639/118769147-8583c300-b888-11eb-9aad-09b871b72e66.png" alt="i18n Ally hardcoded string extraction UI" width="300"/>
+
+## Commands
+
+`i18n-ally.detect_hard_strings` (expiremental) Detect hard-coded strings in the current file
+
+## Configuration options
+
+```
+// Parser options for extracting HTML, see https://github.com/lokalise/i18n-ally/blob/master/src/extraction/parsers/options.ts
+"i18n-ally.extract.parsers.html": {
+  "attributes": ['title', 'alt', 'placeholder', 'label', 'aria-label'],
+  "ignoredTags": ['script', 'style'],
+  "vBind": true,
+  "inlineText": true
+},
+
+// Enables hard-coded strings detection automatically whenever opening supported a file
+"i18n-ally.extract.autoDetect": false,
+```
