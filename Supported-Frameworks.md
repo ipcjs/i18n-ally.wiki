@@ -10,7 +10,7 @@ Supported frameworks are auto-detected when a matching dependency is found in th
 </td><td>
 <a href="https://github.com/kazupon/vue-i18n"><code>vue-i18n</code></a>,
 <a href="https://github.com/dkfbasel/vuex-i18n"><code>vuex-i18n</code></a>,
-<a href="https://github.com/panter/vue-i18next"><code>vue-i18next</code></a>,
+<a href="https://github.com/intlify/vue-i18n-next"><code>vue-i18n-next</code></a>,
 <a href="https://github.com/nuxt-community/nuxt-i18n"><code>nuxt-i18n</code></a>
 </td><td>
 Vetur or Volar
@@ -20,7 +20,7 @@ Vetur or Volar
 <img src="https://raw.github.com/antfu/i18n-ally/screenshots/frameworks/vue.svg" height="20" alt="">
 <a href="https://kazupon.github.io/vue-i18n/guide/sfc.html">Vue SFC i18n</a>
 </td><td>
-<a href="https://www.npmjs.com/package/@kazupon/vue-i18n-loader"><code>@kazupon/vue-i18n-loader</code></a>
+<a href="https://www.npmjs.com/package/@intlify/vue-i18n-loader"><code>@intlify/vue-i18n-loader</code></a>
 </td><td></td></tr>
 
 <tr><td>
