@@ -26,4 +26,23 @@ File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 
 // Enables hard-coded strings detection automatically whenever opening supported a file
 "i18n-ally.extract.autoDetect": false,
+
+// Make sure that particular refactoring templates would be picked up be the bulk extraction depending on the context
+"i18n-ally.refactor.templates": [
+   {
+     "source": "html-attribute",
+     "templates": [
+       "ttt('{key}')"
+     ],
+     "include": [
+       "Demo.vue", // glob syntax
+       "src/**"
+     ],
+     "exclude": [
+       "Demo.vue", // glob syntax
+       "scr/config/**"
+     ]
+   },
+   ...
+]
 ```
