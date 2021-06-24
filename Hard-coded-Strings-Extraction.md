@@ -15,7 +15,7 @@ File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 
 ## Configuration options
 
-```
+```jsonc
 // Parser options for extracting HTML, see https://github.com/lokalise/i18n-ally/blob/master/src/extraction/parsers/options.ts
 "i18n-ally.extract.parsers.html": {
   "attributes": ['title', 'alt', 'placeholder', 'label', 'aria-label'],
@@ -30,19 +30,22 @@ File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 // Make sure that particular refactoring templates would be picked up be the bulk extraction depending on the context
 "i18n-ally.refactor.templates": [
    {
+     // affect scope (optional)
+     // see https://github.com/lokalise/i18n-ally/blob/master/src/core/types.ts#L156-L156
      "source": "html-attribute",
      "templates": [
-       "ttt('{key}')"
+       "i18n.t('{key}'{args})",
+       "custom.t('{key}'{args})",
      ],
+     // accept globs, resolved to project root (optional)
      "include": [
-       "Demo.vue", // glob syntax
-       "src/**"
+       "src/**/*.{vue,ts,js}",
+       "index.html"
      ],
      "exclude": [
-       "Demo.vue", // glob syntax
        "scr/config/**"
      ]
    },
-   ...
+   // ...
 ]
 ```
