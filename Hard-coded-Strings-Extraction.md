@@ -1,7 +1,8 @@
 ## Supported 
 
 * Vue templates,
-* JSX templates.
+* JSX templates,
+* HTML files.
 
 File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 
