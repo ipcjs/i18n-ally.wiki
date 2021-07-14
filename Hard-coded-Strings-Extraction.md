@@ -14,7 +14,7 @@ File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 
 `i18n-ally.detect_hard_strings` (expiremental) Detect hard-coded strings in the current file
 
-## Configuration options
+## Configuration options (document enabledFrameworks: at least general)
 
 ```jsonc
 // Parser options for extracting HTML, see https://github.com/lokalise/i18n-ally/blob/master/src/extraction/parsers/options.ts
