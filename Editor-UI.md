@@ -1,6 +1,6 @@
 > Available from v2.0
 
-i18n Ally provides a Webview bases editor for you to manage translations of a key in one page and do review and collaboration. You can open the editor via the translation hover or the sidebar items. 
+i18n Ally provides a Webview based editor for you to manage translations of a key in one page and do review and collaboration. You can open the editor via the translation hover or the sidebar items. 
 
 ![](https://github.com/antfu/i18n-ally/blob/screenshots/editor.png?raw=true)
 
