@@ -1,6 +1,6 @@
 <br>
 <p align='center'>
-<img src='https://github.com/antfu/i18n-ally/blob/master/res/logo.svg' width='70'/>
+<img src='https://github.com/antfu/i18n-ally/blob/main/res/logo.svg' width='70'/>
 </p>
 
 <br>
