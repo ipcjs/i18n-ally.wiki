@@ -8,6 +8,8 @@ File types supported: `vue`, `js`, `ts`, `jsx`, `tsx`
 
 ## Extraction UI (TODO Screenshots of triggers and before/after result)
 
+Strings could be ignored within file and within the project from a quick fix menu.
+
 <img src="https://user-images.githubusercontent.com/1920639/118769147-8583c300-b888-11eb-9aad-09b871b72e66.png" alt="i18n Ally hardcoded string extraction UI" width="300"/>
 
 ## Commands
