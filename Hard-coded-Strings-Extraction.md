@@ -21,10 +21,10 @@ Strings could be ignored within file and within the project from a quick fix men
 ```jsonc
 // Parser options for extracting HTML, see https://github.com/lokalise/i18n-ally/blob/master/src/extraction/parsers/options.ts
 "i18n-ally.extract.parsers.html": {
-  "attributes": ['title', 'alt', 'placeholder', 'label', 'aria-label'],
-  "ignoredTags": ['script', 'style'],
-  "vBind": true,
-  "inlineText": true
+    "attributes": ["text", "title", "alt", "placeholder", "label", "aria-label"],
+    "ignoredTags": ["script", "style"],
+    "vBind": true,
+    "inlineText": true
 },
 
 // Enables hard-coded strings detection automatically whenever opening supported a file
