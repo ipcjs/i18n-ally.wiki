@@ -46,7 +46,7 @@ Strings could be ignored within file and within the project from a quick fix men
        "index.html"
      ],
      "exclude": [
-       "scr/config/**"
+       "src/config/**"
      ]
    },
    // ...
