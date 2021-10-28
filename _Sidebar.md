@@ -1,38 +1,38 @@
 <br>
 <p align='center'>
-<img src='https://cdn.jsdelivr.net/gh/MegEngine/MegSpot/src/renderer/assets/images/logo.png' width='250'/>
+<img src='https://github.com/antfu/i18n-ally/blob/main/res/logo.svg' width='70'/>
 </p>
 
 <br>
 
-[**🏠 Home**](https://github.com/MegEngine/MegSpot/wiki/)
+[**🏠 Home**](https://github.com/antfu/i18n-ally/wiki)
 
-**✨ Features**
+[**💭 FAQ**](https://github.com/antfu/i18n-ally/wiki/FAQ)
 
-- 图片对比
-  - [选中操作(推荐了解)](https://github.com/MegEngine/MegSpot/wiki/select_CN)
-  - [普通对比](https://github.com/MegEngine/MegSpot/wiki/iamgeCompare_CN)
-  - [拖拽对比](https://github.com/MegEngine/MegSpot/wiki/dragComapre_CN)
-  - [图片查看器](https://github.com/MegEngine/MegSpot/wiki/imagePreview_CN)
-- [视频对比](https://github.com/MegEngine/MegSpot/wiki/videoCompare_CN)
-  - [选择不同视频的任意截屏进行图片对比](https://github.com/MegEngine/MegSpot/wiki/videoImageComapre_CN)
-- [文件选择](https://github.com/MegEngine/MegSpot/wiki/fileSelector_CN)
-  - [文件列表](https://github.com/MegEngine/MegSpot/wiki/fileList_CN)
-  - [文件长廊](https://github.com/MegEngine/MegSpot/wiki/fileGallery_CN)
-- [Linux 支持命令启动](https://github.com/MegEngine/MegSpot/wiki/linuxCommand_CN)
-- [帮助视频](https://github.com/MegEngine/MegSpot/wiki/helpVideo_CN)
-- [自动更新](https://github.com/MegEngine/MegSpot/wiki/autoUpdate_CN)
+[**🧱 Frameworks**](https://github.com/antfu/i18n-ally/wiki/Supported-Frameworks)
 
-[**✨ Download**](https://github.com/MegEngine/MegSpot/releases)
+[**📝 Editor UI**](https://github.com/antfu/i18n-ally/wiki/Editor-UI)
 
-[**💭 FAQ**](https://github.com/MegEngine/MegSpot/wiki/FAQ_CN)
+[**👁‍🗨 Review & Collaborate**](https://github.com/antfu/i18n-ally/wiki/Review-&-Collaboration-System)
+
+[**🪨 Hard-coded Strings Extraction**](https://github.com/antfu/i18n-ally/wiki/Hard-coded-Strings-Extraction)
 
 **⚙️ Configurations**
 
-[**🌏 Language**](https://github.com/antfu/i18n-ally/wiki/Configurations_CN)
+- [Common](https://github.com/antfu/i18n-ally/wiki/Configurations)
+- [Locale Formats](https://github.com/antfu/i18n-ally/wiki/Locale-Formats)
+- [Machine Translation](https://github.com/antfu/i18n-ally/wiki/Machine-Translation)
+- [Path Matcher](https://github.com/antfu/i18n-ally/wiki/Path-Matcher)
+- [Namespaces](https://github.com/antfu/i18n-ally/wiki/Namespaces)
+- [Custom Framework](https://github.com/antfu/i18n-ally/wiki/Custom-Framework)
 
-[**🔩 Contribute**](https://github.com/MegEngine/MegSpot/wiki/Contribute_CN)
+**🗃 Migration**
 
-<span style="display:none">[**📰 Changelog**](https://github.com/MegEngine/MegSpot/blob/main/CHANGELOG.md)</span>
+- [Migration from v1.x](https://github.com/antfu/i18n-ally/wiki/Migration-v1.x)
+- [Migration from v0.x](https://github.com/antfu/i18n-ally/wiki/Migration-v0.x)
+  [**🌏 Language**](https://github.com/antfu/i18n-ally/wiki/Configurations_CN)
 
+[**🔩 Contribute**](https://github.com/antfu/i18n-ally/wiki/Contribute)
+
+[**📰 Changelog**](https://github.com/antfu/i18n-ally/blob/master/CHANGELOG.md)
 <br>
