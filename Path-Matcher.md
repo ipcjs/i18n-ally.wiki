@@ -112,7 +112,7 @@ i18n
 
 ```js
 // Path Matcher
-'{namespaces}/{locales}.yaml'
+'{namespaces}/{locale}.yaml'
 
 // Example Path
 'attributes/bar/en.yaml'
