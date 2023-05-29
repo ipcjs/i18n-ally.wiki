@@ -6,7 +6,7 @@ Create file `.vscode/i18n-ally-custom-framework.yml` then copy and paste the con
 # .vscode/i18n-ally-custom-framework.yml
 
 # An array of strings which contain Language Ids defined by VS Code
-# You can check avaliable language ids here: https://code.visualstudio.com/docs/languages/overview#_language-id
+# You can check available language ids here: https://code.visualstudio.com/docs/languages/identifiers
 languageIds:
   - javascript
   - typescript
